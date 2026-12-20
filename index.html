@@ -40,8 +40,13 @@
 
   <style>
     /* 11+ programme: scoped styles; existing teaching and portal flows are unchanged. */
-    .navlinks { gap: clamp(2px, 1.7vw, 22px); }
+    .navlinks { gap: clamp(2px, 1vw, 14px); }
     .navlinks > a { white-space: nowrap; }
+    .navlinks > a.nav-powerhouse, .mobile-nav a.nav-powerhouse, .footer-links a.nav-powerhouse { color: var(--red); font-weight: 800; background: rgba(215,25,32,.08); border-radius: 10px; }
+    .navlinks > a.nav-powerhouse:hover, .mobile-nav a.nav-powerhouse:hover, .footer-links a.nav-powerhouse:hover { background: rgba(215,25,32,.15); }
+    a.nav-powerhouse:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+    .eleven-plus .eleven-tagline { color: var(--navy); font-weight: 700; font-size: 1.15rem; }
+    .eleven-card .spark-full-name { color: var(--navy); font-weight: 600; margin-bottom: 14px; }
     .eleven-plus { background: linear-gradient(145deg, #f0f4fc, #fff 55%, #fff5f5); }
     .eleven-intro { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: center; }
     .eleven-eyebrow { color: var(--red); font-size: .8rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
@@ -118,7 +123,7 @@
         <a href="#outcomes">Outcomes</a>
         <a href="#difference">Difference</a>
         <a href="#tuition">Tuition</a>
-        <a href="#eleven-plus">11+</a>
+        <a href="#eleven-plus" class="nav-powerhouse">11+ Powerhouse</a>
         <a href="#how">Method</a>
         <a href="#faq">FAQ</a>
         <a href="#reviews">Reviews</a>
@@ -132,7 +137,7 @@
       <a href="#outcomes">Outcomes</a>
       <a href="#difference">Difference</a>
       <a href="#tuition">Tuition</a>
-        <a href="#eleven-plus">11+</a>
+        <a href="#eleven-plus" class="nav-powerhouse">11+ Powerhouse</a>
       <a href="#how">Method</a>
       <a href="#faq">FAQ</a>
       <a href="#reviews">Reviews</a>
@@ -475,7 +480,8 @@
         <div class="eleven-intro">
           <div>
             <div class="eleven-eyebrow">Year 4 &amp; Year 5 · South West Herts 11+</div>
-            <h2 id="eleven-title">11+ preparation.<br>Confidence. Understanding. Progress.</h2>
+            <h2 id="eleven-title">11+ Powerhouse</h2>
+            <p class="eleven-tagline">Expert Teaching. Intelligent Practice. Visible Progress.</p>
             <p class="eleven-lead">Expert teaching, purposeful practice and a clear picture of your child’s progress. Our 11+ programme brings together Maths and Verbal Reasoning lessons, our Foundation and Mastery platforms, and personalised SPARK reports to support learning throughout the week.</p>
             <div class="eleven-actions">
               <a href="#contact" class="btn btn-primary">Enquire about 11+ tuition</a>
@@ -516,7 +522,8 @@
           </article>
           <article class="eleven-card eleven-spark">
             <span class="eleven-tag">SPARK · Weekly reports</span>
-            <h3>Know how your child is progressing</h3>
+            <h3>SPARK — Turn Insight into Progress</h3>
+            <p class="spark-full-name">Student Progress, Accuracy, Revision &amp; Knowledge</p>
             <p>Personalised weekly SPARK reports for Year 4 and Year 5 bring together performance in your child’s enrolled subjects, including Maths and Verbal Reasoning. See strengths, areas for improvement, progress and learning priorities, so you know where to focus support at home.</p>
           </article>
           <article class="eleven-card">
@@ -920,7 +927,7 @@
         <a href="#outcomes">Outcomes</a>
         <a href="#difference">Difference</a>
         <a href="#tuition">Tuition</a>
-        <a href="#eleven-plus">11+</a>
+        <a href="#eleven-plus" class="nav-powerhouse">11+ Powerhouse</a>
         <a href="#how">Method</a>
         <a href="#faq">FAQ</a>
         <a href="#reviews">Reviews</a>
