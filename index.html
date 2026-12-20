@@ -37,6 +37,37 @@
 
   <!-- CSS -->
   <link rel="stylesheet" href="/styles.css?v=20260208-1" />
+
+  <style>
+    /* 11+ programme: scoped styles; existing teaching and portal flows are unchanged. */
+    .navlinks { gap: clamp(2px, 1.7vw, 22px); }
+    .navlinks > a { white-space: nowrap; }
+    .eleven-plus { background: linear-gradient(145deg, #f0f4fc, #fff 55%, #fff5f5); }
+    .eleven-intro { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: center; }
+    .eleven-eyebrow { color: var(--red); font-size: .8rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .eleven-plus h2 { font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.18; color: var(--navy); margin: 12px 0 20px; }
+    .eleven-lead { font-size: 1.08rem; color: var(--muted); }
+    .eleven-summary { background: var(--navy); color: #fff; border-radius: 22px; padding: 28px; }
+    .eleven-summary h3 { color: #fff; margin-top: 0; font-size: 1.35rem; }
+    .eleven-summary ul { padding-left: 20px; margin-bottom: 0; }
+    .eleven-summary li { margin: 10px 0; }
+    .eleven-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 32px 0; }
+    .eleven-card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 25px; box-shadow: 0 8px 24px rgba(11,42,111,.04); }
+    .eleven-card h3 { color: var(--navy); margin: 10px 0; font-size: 1.2rem; }
+    .eleven-card p { color: var(--muted); margin: 0; }
+    .eleven-tag { color: var(--red); font-size: .76rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+    .eleven-spark { border-top: 4px solid var(--red); }
+    .eleven-journey { padding: 28px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
+    .eleven-journey h3 { margin-top: 0; color: var(--navy); }
+    .eleven-journey ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; padding-left: 22px; margin-bottom: 0; }
+    .eleven-journey li { padding-left: 4px; color: var(--muted); }
+    .eleven-journey strong { display: block; color: var(--navy); margin-bottom: 6px; }
+    .eleven-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .eleven-footnote { color: var(--muted); font-size: .9rem; margin: 16px 0 0; }
+    @media (min-width: 761px) and (max-width: 980px) { .navlinks > a { padding: 10px 7px; font-size: .9rem; } }
+    @media (max-width: 980px) { .eleven-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .eleven-intro { grid-template-columns: 1fr; } .eleven-journey ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 600px) { .eleven-grid, .eleven-journey ol { grid-template-columns: 1fr; } .eleven-card, .eleven-summary, .eleven-journey { padding: 22px; } .eleven-actions .btn { width: 100%; } }
+  </style>
 </head>
 
 <body id="top">
@@ -87,6 +118,7 @@
         <a href="#outcomes">Outcomes</a>
         <a href="#difference">Difference</a>
         <a href="#tuition">Tuition</a>
+        <a href="#eleven-plus">11+</a>
         <a href="#how">Method</a>
         <a href="#faq">FAQ</a>
         <a href="#reviews">Reviews</a>
@@ -100,6 +132,7 @@
       <a href="#outcomes">Outcomes</a>
       <a href="#difference">Difference</a>
       <a href="#tuition">Tuition</a>
+        <a href="#eleven-plus">11+</a>
       <a href="#how">Method</a>
       <a href="#faq">FAQ</a>
       <a href="#reviews">Reviews</a>
@@ -430,9 +463,98 @@
               <li>Small batches for personal attention</li>
             </ul>
 
-            <a href="#contact" class="btn btn-outline">Enquire for 11+</a>
+            <a href="#eleven-plus" class="btn btn-outline">Explore our 11+ programme</a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- 11+ PROGRAMME -->
+    <section id="eleven-plus" class="section eleven-plus" aria-labelledby="eleven-title">
+      <div class="container">
+        <div class="eleven-intro">
+          <div>
+            <div class="eleven-eyebrow">Year 4 &amp; Year 5 · South West Herts 11+</div>
+            <h2 id="eleven-title">11+ preparation.<br>Confidence. Understanding. Progress.</h2>
+            <p class="eleven-lead">Expert teaching, purposeful practice and a clear picture of your child’s progress. Our 11+ programme brings together Maths and Verbal Reasoning lessons, our Foundation and Mastery platforms, and personalised SPARK reports to support learning throughout the week.</p>
+            <div class="eleven-actions">
+              <a href="#contact" class="btn btn-primary">Enquire about 11+ tuition</a>
+              <a href="https://lessons.futureperfect.education/" class="btn btn-outline" target="_blank" rel="noopener">Student portal ↗</a>
+            </div>
+          </div>
+          <aside class="eleven-summary" aria-label="Our 11+ approach">
+            <h3>Every part works together.</h3>
+            <ul>
+              <li>Small-group lessons with a maximum of six children</li>
+              <li>Strong foundations before more demanding challenges</li>
+              <li>Practice, explanations and revision between lessons</li>
+              <li>Weekly insights to help parents support progress</li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="eleven-grid">
+          <article class="eleven-card">
+            <span class="eleven-tag">Teaching</span>
+            <h3>Lessons that build understanding</h3>
+            <p>Structured Maths and Verbal Reasoning teaching with a focus on South West Herts 11+ preparation. We explain methods, explore the reasoning behind answers and help children apply what they learn to unfamiliar questions. Lessons are available face-to-face in Carpenders Park, Watford, or online.</p>
+          </article>
+          <article class="eleven-card">
+            <span class="eleven-tag">Year 4 · Foundation</span>
+            <h3>A confident start to Verbal Reasoning</h3>
+            <p>Year 4 VR Foundation develops vocabulary, reasoning skills and familiarity with question types. Learn &amp; Practise introduces methods, while progressive levels and Stretch practice help children consolidate their understanding. More challenging work and Timed Practice unlock as they demonstrate readiness.</p>
+          </article>
+          <article class="eleven-card">
+            <span class="eleven-tag">Year 5 · Mastery</span>
+            <h3>Verbal Reasoning with greater depth</h3>
+            <p>Year 5 VR Mastery develops the skills to recognise patterns, work with words and solve unfamiliar reasoning problems. Stretch tests give children space to think carefully; timed tests develop pace and exam confidence. Reviewing worked explanations makes each test an opportunity to learn.</p>
+          </article>
+          <article class="eleven-card">
+            <span class="eleven-tag">Maths · Mastery</span>
+            <h3>Go beyond the right answer</h3>
+            <p>Maths Mastery strengthens mathematical understanding through targeted practice, progressive challenge and assessments. Children apply concepts, develop problem-solving skills and revisit areas that need attention. Stretch and timed practice build both careful reasoning and the ability to work under time pressure.</p>
+          </article>
+          <article class="eleven-card eleven-spark">
+            <span class="eleven-tag">SPARK · Weekly reports</span>
+            <h3>Know how your child is progressing</h3>
+            <p>Personalised weekly SPARK reports for Year 4 and Year 5 bring together performance in your child’s enrolled subjects, including Maths and Verbal Reasoning. See strengths, areas for improvement, progress and learning priorities, so you know where to focus support at home.</p>
+          </article>
+          <article class="eleven-card">
+            <span class="eleven-tag">Student portal · Revision</span>
+            <h3>The lesson continues at home</h3>
+            <p>Portal V2 brings lesson resources together: PreLesson sheets, lesson videos, homework and answer packs. Children can revisit available past lessons, replay explanations and practise the methods taught in class. Relevant how-to videos provide extra support where available.</p>
+          </article>
+          <article class="eleven-card">
+            <span class="eleven-tag">Practice · Exam confidence</span>
+            <h3>Build accuracy, then pace</h3>
+            <p>Untimed Stretch practice allows children to think through a method without rushing. Timed Practice helps them develop fluency, concentration and time management. After submitting a test, they can review their answers and worked explanations to understand mistakes and prepare for their next attempt.</p>
+          </article>
+          <article class="eleven-card">
+            <span class="eleven-tag">My Vocabulary</span>
+            <h3>Turn unfamiliar words into knowledge</h3>
+            <p>Children can save unfamiliar words encountered during VR practice to their personal vocabulary bank and revisit them for revision. Regular vocabulary work supports understanding of word meanings and relationships, an important part of confident verbal reasoning.</p>
+          </article>
+          <article class="eleven-card">
+            <span class="eleven-tag">Ask My Tutor</span>
+            <h3>Bring the right questions to class</h3>
+            <p>If a worked explanation is still unclear after reviewing a completed test, children can use Ask My Tutor and explain what they did not understand. The question, answers, explanation and child’s query are emailed to the tutor and registered parent(s). Follow-up support takes place in class.</p>
+          </article>
+        </div>
+
+        <div class="eleven-journey">
+          <h3>A clear rhythm for learning</h3>
+          <ol>
+            <li><strong>Learn the method</strong>Build understanding through lessons and guided practice.</li>
+            <li><strong>Practise and apply</strong>Complete homework and suitable Foundation or Mastery practice.</li>
+            <li><strong>Review and revisit</strong>Read explanations, replay available videos and revise vocabulary.</li>
+            <li><strong>Focus the next step</strong>Use SPARK insights and classroom support to address learning priorities.</li>
+          </ol>
+        </div>
+        <div class="eleven-actions">
+          <a href="#contact" class="btn btn-primary">Find the right 11+ starting point</a>
+          <a href="tel:+447725443401" class="btn btn-outline">Speak to Barkha or Sej</a>
+        </div>
+        <p class="eleven-footnote">Tell us your child’s year group and the support you are looking for. We’ll help you choose the right starting point and explain the resources included with their enrolled subjects.</p>
       </div>
     </section>
 
@@ -798,6 +920,7 @@
         <a href="#outcomes">Outcomes</a>
         <a href="#difference">Difference</a>
         <a href="#tuition">Tuition</a>
+        <a href="#eleven-plus">11+</a>
         <a href="#how">Method</a>
         <a href="#faq">FAQ</a>
         <a href="#reviews">Reviews</a>
@@ -1241,3 +1364,4 @@
   </script>
 </body>
 </html>
+
