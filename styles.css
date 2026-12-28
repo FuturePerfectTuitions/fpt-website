@@ -92,7 +92,7 @@ button, input, select, textarea{ font: inherit; }
 
 /* Headings: premium pairing */
 h1, h2, h3, .section-head h2, .usp-title, .outcome-title, .card-title{
-  font-family: Poppins, Inter, sans-serif;
+  font-family: Georgia, serif;
   font-weight: 600;
   letter-spacing: -0.2px;
   color: #0f2440;
@@ -1309,4 +1309,26 @@ strong{ font-weight: 650; }
   .btn{ transition: none; }
   .usp-item{ transition: none; }
   .hero::before{ transform: none; }
+}
+
+/* Match the Powerhouse heading scale without changing its report viewer. */
+main > section:not(#eleven-plus) :is(h1, h2, h3, .usp-title, .outcome-title, .mini-title, .callout-title) {
+  font-family: Georgia, serif;
+  font-weight: 800;
+  color: #081f55;
+  letter-spacing: -.035em;
+  line-height: 1.09;
+}
+main > .hero h1 { font-size: clamp(2.125rem, 3.8vw, 3.625rem); }
+main > section:not(#eleven-plus) h2:not(.card-title) { font-size: clamp(2.125rem, 3.5vw, 3.25rem); }
+main > section:not(#eleven-plus) :is(h3, .card-title) { font-size: clamp(1.375rem, 1.85vw, 1.625rem); }
+main > section :is(.usp-title, .outcome-title, .mini-title, .callout-title) { font-size: 1.1875rem; }
+
+/* Keep the contact section and header within narrow screens. */
+.contact-grid > *, .form :is(label, input, textarea, select), .topbar .brand { min-width: 0; }
+.form :is(input, textarea, select) { max-width: 100%; }
+.contact-mini { overflow-wrap: anywhere; }
+@media (min-width:761px) and (max-width: 860px) {
+  .topbar .navlinks { gap: 2px; }
+  .topbar .navlinks > a { padding-inline: 5px; font-size: .85rem; }
 }
