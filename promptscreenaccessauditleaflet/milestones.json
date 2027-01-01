@@ -238,5 +238,23 @@
     "lesson": "12",
     "actor": "review",
     "event": "waiting"
+  },
+  {
+    "at": "2027-01-01T14:46:28.570Z",
+    "lesson": "12",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T14:48:17.164Z",
+    "lesson": "13",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T14:50:47.450Z",
+    "lesson": "14",
+    "actor": "review",
+    "event": "reviewed"
   }
 ]
