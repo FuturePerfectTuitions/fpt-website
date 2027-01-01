@@ -160,5 +160,65 @@
     "actor": "author",
     "lesson": "11",
     "event": "hold"
+  },
+  {
+    "at": "2027-01-01T14:24:56.359Z",
+    "lesson": "08",
+    "actor": "review",
+    "event": "ready"
+  },
+  {
+    "at": "2027-01-01T14:26:45Z",
+    "lesson": "11",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T14:26:57Z",
+    "lesson": "12",
+    "actor": "author",
+    "event": "started"
+  },
+  {
+    "at": "2027-01-01T14:28:56.137Z",
+    "lesson": "17",
+    "actor": "review",
+    "event": "ready"
+  },
+  {
+    "at": "2027-01-01T14:30:57Z",
+    "lesson": "12",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T14:31:10Z",
+    "lesson": "13",
+    "actor": "author",
+    "event": "started"
+  },
+  {
+    "at": "2027-01-01T14:31:59.323Z",
+    "lesson": "11",
+    "actor": "review",
+    "event": "ready"
+  },
+  {
+    "at": "2027-01-01T14:33:00.155Z",
+    "lesson": "12",
+    "actor": "review",
+    "event": "hold"
+  },
+  {
+    "at": "2027-01-01T14:34:10Z",
+    "lesson": "13",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T14:34:23Z",
+    "lesson": "14",
+    "actor": "author",
+    "event": "started"
   }
 ]
