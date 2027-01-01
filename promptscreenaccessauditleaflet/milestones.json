@@ -916,5 +916,41 @@
     "lesson": "11",
     "actor": "author",
     "event": "started"
+  },
+  {
+    "at": "2027-01-01T22:18:16Z",
+    "lesson": "01",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:18:16Z",
+    "lesson": "02",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:18:16Z",
+    "lesson": "03",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:18:16Z",
+    "lesson": "04",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:18:16Z",
+    "lesson": "05",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:18:16Z",
+    "lesson": "06",
+    "actor": "author",
+    "event": "brief"
   }
 ]
