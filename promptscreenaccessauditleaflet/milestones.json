@@ -124,5 +124,11 @@
     "lesson": "09",
     "actor": "review",
     "event": "confirmed"
+  },
+  {
+    "at": "2027-01-01T14:16:36Z",
+    "lesson": "08",
+    "actor": "author",
+    "event": "started"
   }
 ]
