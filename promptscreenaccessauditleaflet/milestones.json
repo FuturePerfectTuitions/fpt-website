@@ -634,5 +634,53 @@
     "lesson": "09",
     "actor": "author",
     "event": "started"
+  },
+  {
+    "at": "2027-01-01T20:52:44.863Z",
+    "lesson": "13",
+    "actor": "dot",
+    "event": "resumed"
+  },
+  {
+    "at": "2027-01-01T20:52:44.863Z",
+    "lesson": "14",
+    "actor": "dot",
+    "event": "resumed"
+  },
+  {
+    "at": "2027-01-01T20:52:44.863Z",
+    "lesson": "15",
+    "actor": "dot",
+    "event": "resumed"
+  },
+  {
+    "at": "2027-01-01T20:52:44.863Z",
+    "lesson": "16",
+    "actor": "dot",
+    "event": "resumed"
+  },
+  {
+    "at": "2027-01-01T20:52:44.863Z",
+    "lesson": "18",
+    "actor": "dot",
+    "event": "resumed"
+  },
+  {
+    "at": "2027-01-01T20:52:44.863Z",
+    "lesson": "19",
+    "actor": "dot",
+    "event": "resumed"
+  },
+  {
+    "at": "2027-01-01T20:52:44.863Z",
+    "lesson": "20",
+    "actor": "dot",
+    "event": "resumed"
+  },
+  {
+    "at": "2027-01-01T20:52:44.863Z",
+    "lesson": "21",
+    "actor": "dot",
+    "event": "resumed"
   }
 ]
