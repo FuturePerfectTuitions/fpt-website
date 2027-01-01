@@ -802,5 +802,11 @@
     "lesson": "09",
     "actor": "review",
     "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T21:37:22.895Z",
+    "lesson": "07",
+    "actor": "dot",
+    "event": "building"
   }
 ]
