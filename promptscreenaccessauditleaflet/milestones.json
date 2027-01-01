@@ -1300,5 +1300,29 @@
     "lesson": "12",
     "actor": "review",
     "event": "ready"
+  },
+  {
+    "at": "2027-01-01T23:45:01Z",
+    "lesson": "13",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T23:45:01Z",
+    "lesson": "13",
+    "actor": "review",
+    "event": "ready"
+  },
+  {
+    "at": "2027-01-01T23:55:01Z",
+    "lesson": "14",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T23:55:01Z",
+    "lesson": "14",
+    "actor": "review",
+    "event": "ready"
   }
 ]
