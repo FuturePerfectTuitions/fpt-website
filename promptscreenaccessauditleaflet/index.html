@@ -113,7 +113,6 @@ const $=id=>document.getElementById(id);
 const actors={author:'ChatGPT',review:'Reviewer',dot:'Dot',team:'FPT team'};
 const titles=['Project','Settings','Figures of Speech','Non-chronological Reports','Punctuation and Comprehension','Instructional Reports','Verbal Reasoning','Comparing Texts','Advertising','Diary Writing','Persuasive Writing','Verbal Reasoning','Riddles and Puzzles','Myths and Legends','Parentheses','Relative Clauses','Conjunctions','Modal Verbs','Spellings, part 1','Spellings, part 2','Spellings, part 3','Spellings, part 4','Revision packs 1 and 2','Learning and Performing a Poem','Narrative Writing','Character Description','Beginning and Build-up','Planning the Dilemma','Writing the Dilemma','Closing and Editing','Reading Assessment','Degrees of Possibility','Reading Comprehension','Improving Sentences','Suspense and Thrillers','Character Descriptions and Recounting','Similes and Metaphors'];
 const waiting=['Waiting for an internal check. No action needed from you.','Waiting','wait'];
-const resolved=['Your input was requested at this point. The issue has since been resolved.','Resolved','done'];
 const words={
 joined:['Dot took on production and delivery. ChatGPT and the reviewer handle teaching and checks.','Handover','done'],
 started:['Work on the teaching plan has begun.','In progress'],
@@ -156,14 +155,47 @@ function validate(items){
  const key=[Date.parse(it.at),it.lesson,it.actor,it.event].join('|');
  if(seen.has(key))return false;seen.add(key);return true});
 }
+// Match open work to its first confirmed outcome in the full lesson timeline.
+// The source stays append-only. Filters affect visibility, never completion.
+const finishes={
+ started:{brief:'Drafting finished and the plan went for review'},
+ brief:{ready:'Submitted plan passed review',reviewed:'Initial review recorded',revise:'Review finished with changes requested',check_homework:'Review returned for a homework check'},
+ revise:{ready:'Teaching revisions passed review'},
+ check_homework:{ready:'Homework check completed'},
+ check_version:{ready:'File version checked'},
+ building:{proof:'Materials submitted for final review'},
+ ready:{proof:'Production finished and materials submitted for review'},
+ proof:{approved:'Final review passed',changes:'Review finished with corrections requested'},
+ changes:{approved:'Production corrections approved'},
+ waiting:{resumed:'Internal check completed'},
+ hold:{resumed:'Internal check completed'},
+ owner_action:{resumed:'Request resolved'}
+};
+function completions(timeline){
+ const done=new Map(),pending=new Map();
+ for(let i=timeline.length-1;i>=0;i--){
+  const e=timeline[i];
+  if(!pending.has(e.lesson))pending.set(e.lesson,new Set());
+  const open=pending.get(e.lesson);
+  for(const start of open){
+   let label=finishes[start.event][e.event];
+   // Older internal holds predate explicit resolution events.
+   if(start.event==='hold'&&start.actor==='author'&&e.event==='brief')label='Wait ended with submission of the teaching plan';
+   if(start.event==='hold'&&start.actor==='review'&&e.event==='ready')label='Teaching review passed';
+   if(label){done.set(start,{label,at:e.at});open.delete(start)}
+  }
+  if(Object.hasOwn(finishes,e.event))open.add(e);
+ }
+ return done;
+}
+function completedText(start,end){
+ const from=new Date(start.at),to=new Date(end.at);
+ const when=day.format(from)===day.format(to)?'at '+clock.format(to):'on '+short.format(to)+' at '+clock.format(to);
+ return end.label+' '+when+'.';
+}
 function paint(){
  let lesson=$('lesson').value,who=$('who').value;
- // Resolve requests using the full history, even when a different contributor closed them.
- const closed=new Set(),resolvedRequests=new Set();
- for(const e of entries){
-  if(e.event==='resumed')closed.add(e.lesson);
-  if(e.event==='owner_action'&&closed.has(e.lesson))resolvedRequests.add(e);
- }
+ const done=completions(entries);
  const list=entries.filter(it=>(!lesson||lesson===it.lesson)&&(!who||it.actor===who));
  const live=new Set(entries.filter(e=>['verified','published'].includes(e.event)&&e.lesson!=='00').map(e=>e.lesson));
  $('count').textContent=live.size+' / 36';
@@ -177,7 +209,8 @@ function paint(){
  const dt=new Date(e.at),key=day.format(dt);
  if(last!==key){last=key;ol=node('ol');frag.append(node('h3',key,'date'),ol)}
  const li=node('li'),tm=node('time',clock.format(dt));tm.dateTime=e.at;
- const copy=node('div',undefined,'copy'),[msg,tag,colour]=resolvedRequests.has(e)?resolved:words[e.event];
+ const end=done.get(e);
+ const copy=node('div',undefined,'copy'),[msg,tag,colour]=end?[completedText(e,end),'Completed','good']:words[e.event];
  const label=e.lesson==='00'?'Project update':'Lesson '+e.lesson+' · '+titles[+e.lesson];
  copy.append(node('b',label),node('p',e.event==='published'&&e.actor!=='team'?'The revised lesson is published for eligible pupils.':msg));
  li.append(tm,copy,node('span',actors[e.actor],'person '+e.actor),node('span',tag,'tag '+(colour||'')));
