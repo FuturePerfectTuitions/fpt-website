@@ -1108,5 +1108,17 @@
     "lesson": "19",
     "actor": "author",
     "event": "brief"
+  },
+  {
+    "at": "2027-01-01T23:04:14.797Z",
+    "lesson": "02",
+    "actor": "dot",
+    "event": "waiting"
+  },
+  {
+    "at": "2027-01-01T23:04:14.797Z",
+    "lesson": "03",
+    "actor": "dot",
+    "event": "waiting"
   }
 ]
