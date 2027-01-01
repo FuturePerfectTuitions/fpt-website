@@ -1234,5 +1234,17 @@
     "lesson": "09",
     "actor": "review",
     "event": "ready"
+  },
+  {
+    "at": "2027-01-01T23:40:00Z",
+    "lesson": "10",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T23:40:00Z",
+    "lesson": "10",
+    "actor": "review",
+    "event": "ready"
   }
 ]
