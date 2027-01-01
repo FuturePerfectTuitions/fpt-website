@@ -220,5 +220,17 @@
     "lesson": "14",
     "actor": "author",
     "event": "started"
+  },
+  {
+    "at": "2027-01-01T14:36:44Z",
+    "lesson": "14",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T14:42:01Z",
+    "lesson": "12",
+    "actor": "author",
+    "event": "resumed"
   }
 ]
