@@ -1,0 +1,128 @@
+[
+  {
+    "at": "2026-12-31T13:10:13Z",
+    "lesson": "01",
+    "actor": "team",
+    "event": "published"
+  },
+  {
+    "at": "2026-12-31T15:19:29Z",
+    "lesson": "02",
+    "actor": "team",
+    "event": "published"
+  },
+  {
+    "at": "2026-12-31T15:19:29Z",
+    "lesson": "03",
+    "actor": "team",
+    "event": "published"
+  },
+  {
+    "at": "2026-12-31T16:03:30Z",
+    "lesson": "04",
+    "actor": "team",
+    "event": "published"
+  },
+  {
+    "at": "2026-12-31T16:51:24Z",
+    "lesson": "05",
+    "actor": "team",
+    "event": "published"
+  },
+  {
+    "at": "2026-12-31T17:06:53Z",
+    "lesson": "06",
+    "actor": "team",
+    "event": "published"
+  },
+  {
+    "at": "2026-12-31T17:39:02Z",
+    "lesson": "07",
+    "actor": "team",
+    "event": "published"
+  },
+  {
+    "at": "2027-01-01T12:51:00Z",
+    "lesson": "08",
+    "actor": "dot",
+    "event": "files"
+  },
+  {
+    "at": "2027-01-01T13:03:00Z",
+    "lesson": "08",
+    "actor": "dot",
+    "event": "playback"
+  },
+  {
+    "at": "2027-01-01T13:10:36Z",
+    "lesson": "08",
+    "actor": "team",
+    "event": "published"
+  },
+  {
+    "at": "2027-01-01T13:13:45Z",
+    "lesson": "00",
+    "actor": "dot",
+    "event": "joined"
+  },
+  {
+    "at": "2027-01-01T13:25:05Z",
+    "lesson": "08",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T13:33:00Z",
+    "lesson": "09",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T13:45:00Z",
+    "lesson": "17",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T13:56:32.397Z",
+    "lesson": "08",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T13:56:32.397Z",
+    "lesson": "09",
+    "actor": "review",
+    "event": "ready"
+  },
+  {
+    "at": "2027-01-01T13:56:32.397Z",
+    "lesson": "17",
+    "actor": "review",
+    "event": "check_homework"
+  },
+  {
+    "at": "2027-01-01T14:02:00Z",
+    "lesson": "10",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T14:05:00Z",
+    "lesson": "08",
+    "actor": "dot",
+    "event": "check_version"
+  },
+  {
+    "at": "2027-01-01T14:10:07Z",
+    "lesson": "10",
+    "actor": "review",
+    "event": "ready"
+  },
+  {
+    "at": "2027-01-01T14:10:07Z",
+    "lesson": "09",
+    "actor": "review",
+    "event": "confirmed"
+  }
+]
