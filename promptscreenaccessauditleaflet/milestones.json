@@ -1180,5 +1180,29 @@
     "lesson": "08",
     "actor": "review",
     "event": "ready"
+  },
+  {
+    "at": "2027-01-01T23:19:59.171Z",
+    "lesson": "04",
+    "actor": "dot",
+    "event": "building"
+  },
+  {
+    "at": "2027-01-01T23:19:59.599Z",
+    "lesson": "05",
+    "actor": "dot",
+    "event": "building"
+  },
+  {
+    "at": "2027-01-01T23:20:00.011Z",
+    "lesson": "06",
+    "actor": "dot",
+    "event": "building"
+  },
+  {
+    "at": "2027-01-01T23:23:00.290Z",
+    "lesson": "08",
+    "actor": "dot",
+    "event": "building"
   }
 ]
