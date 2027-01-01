@@ -1222,5 +1222,17 @@
     "lesson": "17",
     "actor": "review",
     "event": "ready"
+  },
+  {
+    "at": "2027-01-01T23:30:28Z",
+    "lesson": "09",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T23:30:28Z",
+    "lesson": "09",
+    "actor": "review",
+    "event": "ready"
   }
 ]
