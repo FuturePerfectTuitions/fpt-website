@@ -772,5 +772,17 @@
     "lesson": "03",
     "actor": "author",
     "event": "brief"
+  },
+  {
+    "at": "2027-01-01T21:20:05Z",
+    "lesson": "07",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T21:20:05Z",
+    "lesson": "07",
+    "actor": "review",
+    "event": "ready"
   }
 ]
