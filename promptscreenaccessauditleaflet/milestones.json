@@ -1324,5 +1324,23 @@
     "lesson": "14",
     "actor": "review",
     "event": "ready"
+  },
+  {
+    "at": "2027-01-01T23:50:46.595Z",
+    "lesson": "12",
+    "actor": "dot",
+    "event": "building"
+  },
+  {
+    "at": "2027-01-01T23:55:35.573Z",
+    "lesson": "13",
+    "actor": "dot",
+    "event": "building"
+  },
+  {
+    "at": "2027-01-01T23:57:56.144Z",
+    "lesson": "14",
+    "actor": "dot",
+    "event": "building"
   }
 ]
