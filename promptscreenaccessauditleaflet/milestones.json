@@ -136,5 +136,17 @@
     "lesson": "09",
     "actor": "dot",
     "event": "resumed"
+  },
+  {
+    "at": "2027-01-01T14:18:18Z",
+    "lesson": "08",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T14:18:31Z",
+    "lesson": "17",
+    "actor": "author",
+    "event": "started"
   }
 ]
