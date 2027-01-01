@@ -952,5 +952,29 @@
     "lesson": "06",
     "actor": "author",
     "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:21:01Z",
+    "lesson": "08",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:21:01Z",
+    "lesson": "17",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:21:01Z",
+    "lesson": "09",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:21:01Z",
+    "lesson": "10",
+    "actor": "author",
+    "event": "brief"
   }
 ]
