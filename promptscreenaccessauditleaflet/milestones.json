@@ -1288,5 +1288,17 @@
     "lesson": "11",
     "actor": "dot",
     "event": "building"
+  },
+  {
+    "at": "2027-01-01T23:50:00Z",
+    "lesson": "12",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T23:50:00Z",
+    "lesson": "12",
+    "actor": "review",
+    "event": "ready"
   }
 ]
