@@ -394,5 +394,23 @@
     "lesson": "18",
     "actor": "author",
     "event": "brief"
+  },
+  {
+    "at": "2027-01-01T18:34:22.699Z",
+    "lesson": "15",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T18:34:22.699Z",
+    "lesson": "16",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T18:34:22.699Z",
+    "lesson": "18",
+    "actor": "review",
+    "event": "reviewed"
   }
 ]
