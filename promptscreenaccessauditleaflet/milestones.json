@@ -826,5 +826,29 @@
     "lesson": "10",
     "actor": "review",
     "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T21:58:31Z",
+    "lesson": "02",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T21:58:31Z",
+    "lesson": "03",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T21:58:31Z",
+    "lesson": "04",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-01T21:58:31Z",
+    "lesson": "11",
+    "actor": "review",
+    "event": "reviewed"
   }
 ]
