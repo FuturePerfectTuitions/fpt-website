@@ -1018,5 +1018,17 @@
     "lesson": "01",
     "actor": "dot",
     "event": "building"
+  },
+  {
+    "at": "2027-01-01T22:38:25Z",
+    "lesson": "12",
+    "actor": "author",
+    "event": "brief"
+  },
+  {
+    "at": "2027-01-01T22:38:25Z",
+    "lesson": "13",
+    "actor": "author",
+    "event": "brief"
   }
 ]
