@@ -754,5 +754,11 @@
     "lesson": "01",
     "actor": "author",
     "event": "brief"
+  },
+  {
+    "at": "2027-01-01T21:12:54Z",
+    "lesson": "02",
+    "actor": "author",
+    "event": "brief"
   }
 ]
