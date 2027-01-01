@@ -148,5 +148,11 @@
     "lesson": "17",
     "actor": "author",
     "event": "started"
+  },
+  {
+    "at": "2027-01-01T14:22:52Z",
+    "lesson": "17",
+    "actor": "author",
+    "event": "brief"
   }
 ]
