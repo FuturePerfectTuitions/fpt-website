@@ -130,5 +130,11 @@
     "lesson": "08",
     "actor": "author",
     "event": "started"
+  },
+  {
+    "at": "2027-01-01T14:19:43.020Z",
+    "lesson": "09",
+    "actor": "dot",
+    "event": "resumed"
   }
 ]
