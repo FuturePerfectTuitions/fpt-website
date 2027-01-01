@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Year 5 English · Progress log | Future Perfect Tuitions</title>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#102b54">
+<style>
+:root{font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:#102c52;background:#f6f8fb;--muted:#54677e;--line:#dbe3ec;--ink:#102c52}
+*{box-sizing:border-box}
+body,h1,h2,p,ol{margin:0}
+.wrap{width:min(1010px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+header:before{content:"";height:5px;display:block;background:repeating-linear-gradient(52deg,#c21839 0 21px,#fff 21px 34px,#0f2d62 34px 55px,#fff 55px 68px)}
+header .wrap,.row,.refresh,.live,.filters,.person,.date,.foot{display:flex;align-items:center}
+header .wrap,.row,.foot{justify-content:space-between;gap:14px}
+header .wrap{min-height:80px}
+.logo{display:block;width:223px;max-width:53%;height:auto}
+.refresh{gap:14px;font-size:.81rem;color:var(--muted);font-variant-numeric:tabular-nums}
+button,select{border:1px solid #ccd7e3;background:white;color:var(--ink);line-height:1.2;font-family:inherit;font-size:.86rem;min-height:40px;border-radius:8px;padding:8px 13px;cursor:pointer}
+button{display:inline-flex;align-items:center;gap:7px;font-weight:600}
+button:hover,select:hover{border-color:#6688b3;background:#f6f9ff}
+button:focus-visible,select:focus-visible{outline:3px solid #509aec;outline-offset:3px}
+button:disabled{opacity:.72;cursor:wait}
+svg{display:inline-block;flex:none}
+main{padding:30px 0 35px}
+.hero{position:relative;background:linear-gradient(110deg,#0c2448,#133868);border-radius:17px;color:white;padding:26px 32px 25px;overflow:hidden}
+.hero .row{position:relative}
+.eyebrow{font-size:.76rem;font-weight:680;letter-spacing:.15em;text-transform:uppercase;color:#bad2f2}
+h1{font-size:clamp(1.7rem,4vw,2.45rem);letter-spacing:-.04em;font-weight:680;line-height:1.25;margin-top:4px}
+.score{display:flex;align-items:center;justify-content:end;gap:10px;line-height:1.12}
+.score strong{font-size:2rem;font-weight:660;white-space:nowrap;letter-spacing:-.03em}
+.score small{display:block;color:#dce8fa;font-size:.86rem;max-width:6em;line-height:1.25}
+.track{margin-top:20px;display:flex;gap:4px}
+.track span{flex:1;height:9px;background:#496384;border-radius:2px}
+.track .sent{background:#71e0c4}
+.hero p{margin-top:12px;font-size:.88rem;color:#e2edfc}
+.toolbar{margin:30px 0 13px;flex-wrap:wrap}
+h2{font-size:1.25rem;letter-spacing:-.02em}
+.filters{gap:8px;flex-wrap:wrap}
+.filters select{max-width:247px;font-weight:550}
+#reset{display:none;color:#285b91;border:0;background:transparent;padding:5px}
+.meta{font-size:.82rem;color:var(--muted);margin-bottom:20px}
+.date{font-size:.89rem;gap:12px;letter-spacing:.01em;color:#465d78;font-weight:640;margin:21px 0 9px}
+.date:after{content:"";flex:1;height:1px;background:var(--line)}
+ol{padding:0;list-style:none;border:1px solid var(--line);border-radius:14px;background:white;overflow:hidden;box-shadow:0 3px 8px #142c4b04}
+li{padding:17px 20px;display:grid;grid-template-columns:88px minmax(0,1fr) 142px 132px;gap:15px;align-items:center}
+li+li{border-top:1px solid #e8edf4}
+li time{font-variant-numeric:tabular-nums;font-size:.86rem;font-weight:610;color:#405674}
+li b{display:block;font-size:.98rem;font-weight:660;line-height:1.35}
+li p{font-size:.89rem;color:#465b74;margin-top:4px}
+.person{gap:7px;color:#425972;font-size:.86rem;font-weight:520}
+.person:before{content:"";width:8px;height:8px;border-radius:50%;background:#657890}
+.author:before{background:#2367b7}.dot:before{background:#b42249}.review:before{background:#7152b8}
+.tag{justify-self:end;background:#edf3fb;color:#21538c;font-weight:660;font-size:.76rem;line-height:1.3;text-align:center;padding:6px 10px;border-radius:6px}
+.good{background:#e1f6ef;color:#08654d}
+.wait{background:#fff1d8;color:#874a08}
+.done{background:#e6f3f8;color:#135c78}
+#notice{color:#824d11;background:#fff1d8;border-radius:8px;padding:12px;margin:16px 0}
+#notice:empty{display:none}
+#empty{background:white;padding:26px;border-radius:10px;color:#526680;text-align:center}
+.foot{font-size:.8rem;color:var(--muted);margin:24px 0;flex-wrap:wrap}
+.foot a{color:#224e82}
+@media(max-width:800px){
+li{grid-template-columns:80px 1fr auto;gap:4px 10px}
+li .person{grid-column:2;grid-row:2;font-size:.79rem;margin-top:3px}
+li time,.tag{align-self:start}
+li time{padding-top:2px}
+.filters select{max-width:190px}
+}
+@media(max-width:600px){
+header .wrap{min-height:68px}.refresh{gap:4px}.refresh span{display:none}
+main{padding:18px 0}.hero{padding:19px}.hero .row{align-items:flex-end;gap:7px}
+h1{font-size:1.58rem}.eyebrow{font-size:.69rem}.score{gap:4px;flex-direction:column;align-items:end}
+.score small{white-space:nowrap;font-size:.7rem;max-width:none}.score strong{font-size:1.26rem}
+.track{gap:2px;margin-top:15px}.track span{height:7px}
+.hero p{font-size:.8rem}.toolbar{margin-top:22px;gap:10px}
+.filters{width:100%;display:grid;grid-template-columns:1.12fr 1fr}
+.filters select{width:100%;max-width:100%;padding:7px;font-size:.83rem;min-width:0}
+#reset{justify-self:start;min-height:26px}
+li{grid-template-columns:auto 1fr auto;gap:8px 10px;padding:15px}
+li .copy{grid-column:1/-1;grid-row:2}
+li .person{grid-row:1;grid-column:2;font-size:.77rem;justify-self:start;margin:0}
+.person:before{width:6px;height:6px}
+.tag{grid-row:1;grid-column:3;font-size:.69rem;padding:5px 7px}
+li time{font-size:.8rem;padding:0;align-self:center}
+li b{font-size:.95rem}li p{font-size:.86rem}.date{margin-top:18px}
+}
+@media(max-width:365px){.hero{padding:14px}.score small{white-space:normal;text-align:right}.tag{max-width:90px}li{padding:11px;gap:8px}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap"><img class="logo" src="/assets/fpt-logo.png" alt="Future Perfect Tuitions" width="920" height="214">
+<div class="refresh"><span id="check"></span><button type="button" id="refresh"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 10a8.5 8.5 0 1 0-.9 6M21 4v6h-6"/></svg>Refresh</button></div>
+</div></header>
+<main class="wrap">
+<section class="hero"><div class="row"><div><div class="eyebrow">Year 5 English</div><h1>Lesson progress</h1></div><div class="score"><strong id="count">—</strong><small>lessons published</small></div></div>
+<div class="track" id="track" aria-hidden="true"></div><p id="recent">Loading verified milestones…</p></section>
+<div id="notice" role="status"></div>
+<section aria-label="Milestones"><div class="row toolbar"><h2>Activity log</h2><div class="filters"><select id="lesson" aria-label="Filter by lesson"><option value="">All lessons</option></select><select id="who" aria-label="Filter by contributor"><option value="">All contributors</option></select><button id="reset" type="button">Clear filters</button></div></div>
+<div class="meta" id="meta" aria-live="polite">Newest first · UK time · Checks for updates every minute</div>
+<div id="log"></div>
+<noscript>Please turn on JavaScript to view the activity log.</noscript>
+</section>
+<footer class="foot"><span id="foot">Publication and educational review are tracked separately.</span><a href="#top">Back to top ↑</a></footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const actors={author:'ChatGPT',review:'Reviewer',dot:'Dot',team:'FPT team'};
+const titles=['Project','Settings','Figures of Speech','Non-chronological Reports','Punctuation and Comprehension','Instructional Reports','Verbal Reasoning','Comparing Texts','Advertising','Diary Writing','Persuasive Writing','Verbal Reasoning','Riddles and Puzzles','Myths and Legends','Parentheses','Relative Clauses','Conjunctions','Modal Verbs','Spellings, part 1','Spellings, part 2','Spellings, part 3','Spellings, part 4','Revision packs 1 and 2','Learning and Performing a Poem','Narrative Writing','Character Description','Beginning and Build-up','Planning the Dilemma','Writing the Dilemma','Closing and Editing','Reading Assessment','Degrees of Possibility','Reading Comprehension','Improving Sentences','Suspense and Thrillers','Character Descriptions and Recounting','Similes and Metaphors'];
+const words={
+joined:['Dot took on production and delivery. ChatGPT and the reviewer handle teaching and checks.','Handover','done'],
+started:['Work on the teaching plan has begun.','In progress'],
+brief:['Teaching brief submitted for independent review.','Brief submitted'],
+reviewed:['The reviewer recorded the first educational assessment.','Reviewed'],
+ready:['The teaching plan passed independent review and is ready for production.','Ready to build','good'],
+confirmed:['The review record was checked against the approved teaching brief.','Checked','done'],
+revise:['The reviewer returned the teaching material for revision.','Revision needed','wait'],
+check_homework:['The reviewer needs the current homework materials to check an answer.','Check needed','wait'],
+check_version:['A file version needs checking. The published lesson remains available.','Check needed','wait'],
+building:['Production has started on the approved lesson.','In production'],
+recorded:['Narration recorded.','Recorded','done'],
+film:['The lesson video has been assembled.','Video assembled','done'],
+proof:['Finished materials submitted for final review.','In review'],
+changes:['The reviewer requested a production correction.','Correction needed','wait'],
+approved:['The finished lesson passed its final educational review.','Approved','good'],
+playback:['Video playback, pause, resume and captions checked.','Video checked','done'],
+files:['The lesson files in Drive have been checked.','Files checked','done'],
+published:['Publication recorded for the standard and 11+ streams.','Published','good'],
+verified:['Live lesson delivery checks completed.','Verified','good'],
+archived:['The original materials and recovery copies were checked.','Archived','done'],
+hold:['A check is needed before work can continue on this lesson.','On hold','wait'],
+resumed:['The outstanding check was resolved and work resumed.','Resumed'],
+complete:['The Year 5 English project and archive checks are complete.','Complete','good']};
+const zone='Europe/London';
+const fmt=options=>new Intl.DateTimeFormat('en-GB',{timeZone:zone,...options});
+const day=fmt({weekday:'long',year:'numeric',month:'long',day:'numeric'}),clock=fmt({hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}),short=fmt({day:'numeric',month:'short',year:'numeric'});
+const node=(tag,text,cls)=>{let el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el};
+const code=i=>String(i).padStart(2,'0');
+titles.forEach((v,i)=>$('lesson').add(new Option(i?code(i)+' · '+v:'Project updates',code(i))));
+Object.entries(actors).forEach(([k,v])=>$('who').add(new Option(v,k)));
+let entries=[],busy=false,prior='';
+function validate(items){
+ if(!Array.isArray(items)||!items.length)throw Error();
+ const seen=new Set();
+ return items.filter(it=>{
+ if(!it||!Object.hasOwn(words,it.event)||!Object.hasOwn(actors,it.actor)||!/^([0-2][0-9]|3[0-6])$/.test(it.lesson)||!Number.isFinite(Date.parse(it.at)))throw Error();
+ const key=[Date.parse(it.at),it.lesson,it.actor,it.event].join('|');
+ if(seen.has(key))return false;seen.add(key);return true});
+}
+function paint(){
+ let lesson=$('lesson').value,who=$('who').value;
+ const list=entries.filter(it=>(!lesson||lesson===it.lesson)&&(!who||it.actor===who));
+ const live=new Set(entries.filter(e=>['verified','published'].includes(e.event)&&e.lesson!=='00').map(e=>e.lesson));
+ $('count').textContent=live.size+' / 36';
+ const marks=Array.from({length:36},(_,i)=>node('span',undefined,live.has(code(i+1))?'sent':''));
+ $('track').replaceChildren(...marks);
+ if(entries.length){const time=new Date(entries[0].at);$('recent').textContent='Latest milestone · '+short.format(time)+' at '+clock.format(time)+' UK time'}
+ $('reset').style.display=lesson||who?'inline-flex':'none';
+ $('meta').textContent=list.length+' '+(list.length===1?'entry':'entries')+' · Newest first · UK time · Checks every minute';
+ let last='',ol;const frag=document.createDocumentFragment();
+ for(let e of list){
+ const dt=new Date(e.at),key=day.format(dt);
+ if(last!==key){last=key;ol=node('ol');frag.append(node('h3',key,'date'),ol)}
+ const li=node('li'),tm=node('time',clock.format(dt));tm.dateTime=e.at;
+ const copy=node('div',undefined,'copy'),[msg,tag,colour]=words[e.event];
+ const label=e.lesson==='00'?'Project update':'Lesson '+e.lesson+' · '+titles[+e.lesson];
+ copy.append(node('b',label),node('p',e.event==='published'&&e.actor!=='team'?'The revised lesson is published for eligible pupils.':msg));
+ li.append(tm,copy,node('span',actors[e.actor],'person '+e.actor),node('span',tag,'tag '+(colour||'')));
+ ol.append(li)
+ }
+ if(!list.length){let p=node('p','No milestones match these filters.');p.id='empty';frag.append(p)}
+ $('log').replaceChildren(frag);
+}
+const primary='/promptscreenaccessauditleaflet/milestones.json';
+const mirror='https://raw.githubusercontent.com/FuturePerfectTuitions/fpt-website/main/promptscreenaccessauditleaflet/milestones.json';
+async function retrieve(path){
+ const res=await fetch(path+'?v='+Math.floor(Date.now()/30000),{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(12000)});
+ if(!res.ok)throw Error();return validate(await res.json());
+}
+async function refresh(){
+ if(busy)return;busy=true;$('refresh').disabled=true;
+ try{
+ const attempts=await Promise.allSettled([retrieve(primary),retrieve(mirror)]);
+ const valid=attempts.filter(i=>i.status==='fulfilled').map(i=>i.value).sort((a,b)=>b.length-a.length);
+ if(!valid.length||valid[0].length<entries.length)throw Error();
+ let incoming=valid[0].slice().reverse().sort((a,b)=>Date.parse(b.at)-Date.parse(a.at));
+ const signature=JSON.stringify(incoming);
+ if(signature!==prior){entries=incoming;prior=signature;paint()}
+ $('check').textContent='Checked '+clock.format(new Date());
+ $('notice').textContent='';
+ }catch(e){
+ if(!entries.length)$('recent').textContent='Waiting for the first update';
+ $('notice').textContent=(entries.length?'Showing the last available list. ':'')+'Could not refresh the log. Retrying in one minute.';
+ }finally{busy=false;$('refresh').disabled=false}
+}
+$('lesson').onchange=$('who').onchange=paint;
+$('reset').onclick=()=>{$('lesson').value='';$('who').value='';paint()};
+$('refresh').onclick=refresh;
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+setInterval(()=>{if(!document.hidden)refresh()},60000);
+refresh();
+</script>
+</body>
+</html>
