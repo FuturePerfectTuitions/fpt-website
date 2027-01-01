@@ -988,5 +988,17 @@
     "lesson": "01",
     "actor": "review",
     "event": "ready"
+  },
+  {
+    "at": "2027-01-01T22:26:41Z",
+    "lesson": "12",
+    "actor": "author",
+    "event": "started"
+  },
+  {
+    "at": "2027-01-01T22:26:41Z",
+    "lesson": "13",
+    "actor": "author",
+    "event": "started"
   }
 ]
