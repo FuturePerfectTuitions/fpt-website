@@ -808,5 +808,11 @@
     "lesson": "07",
     "actor": "dot",
     "event": "building"
+  },
+  {
+    "at": "2027-01-01T21:38:58.248989Z",
+    "lesson": "07",
+    "actor": "dot",
+    "event": "owner_action"
   }
 ]
