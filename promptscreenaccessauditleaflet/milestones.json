@@ -1972,5 +1972,11 @@
     "lesson": "10",
     "actor": "review",
     "event": "reviewed"
+  },
+  {
+    "at": "2027-01-02T09:58:37Z",
+    "lesson": "23",
+    "actor": "review",
+    "event": "reviewed"
   }
 ]
