@@ -1594,5 +1594,11 @@
     "lesson": "01",
     "actor": "dot",
     "event": "recorded"
+  },
+  {
+    "at": "2027-01-02T05:03:00Z",
+    "lesson": "07",
+    "actor": "review",
+    "event": "revise"
   }
 ]
