@@ -1516,5 +1516,17 @@
     "lesson": "10",
     "actor": "review",
     "event": "ready"
+  },
+  {
+    "at": "2027-01-02T03:49:28.639Z",
+    "lesson": "10",
+    "actor": "dot",
+    "event": "building"
+  },
+  {
+    "at": "2027-01-02T03:52:54.983Z",
+    "lesson": "10",
+    "actor": "dot",
+    "event": "waiting"
   }
 ]
