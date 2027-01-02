@@ -1360,5 +1360,35 @@
     "lesson": "10",
     "actor": "author",
     "event": "brief"
+  },
+  {
+    "at": "2027-01-02T00:19:27.197Z",
+    "lesson": "02",
+    "actor": "dot",
+    "event": "resumed"
+  },
+  {
+    "at": "2027-01-02T00:19:27.197Z",
+    "lesson": "02",
+    "actor": "dot",
+    "event": "building"
+  },
+  {
+    "at": "2027-01-02T00:19:27.197Z",
+    "lesson": "03",
+    "actor": "dot",
+    "event": "resumed"
+  },
+  {
+    "at": "2027-01-02T00:19:27.197Z",
+    "lesson": "03",
+    "actor": "dot",
+    "event": "building"
+  },
+  {
+    "at": "2027-01-02T00:19:27.197Z",
+    "lesson": "15",
+    "actor": "dot",
+    "event": "building"
   }
 ]
