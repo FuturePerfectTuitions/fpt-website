@@ -1444,5 +1444,17 @@
     "lesson": "20",
     "actor": "dot",
     "event": "waiting"
+  },
+  {
+    "at": "2027-01-02T00:58:00Z",
+    "lesson": "10",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-02T00:58:00Z",
+    "lesson": "10",
+    "actor": "review",
+    "event": "revise"
   }
 ]
