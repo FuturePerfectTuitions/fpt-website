@@ -1540,5 +1540,11 @@
     "lesson": "07",
     "actor": "dot",
     "event": "resumed"
+  },
+  {
+    "at": "2027-01-02T04:30:24Z",
+    "lesson": "16",
+    "actor": "author",
+    "event": "brief"
   }
 ]
