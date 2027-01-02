@@ -1612,5 +1612,11 @@
     "lesson": "01",
     "actor": "dot",
     "event": "proof"
+  },
+  {
+    "at": "2027-01-02T05:15:00Z",
+    "lesson": "16",
+    "actor": "author",
+    "event": "brief"
   }
 ]
