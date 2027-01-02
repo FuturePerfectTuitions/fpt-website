@@ -1600,5 +1600,17 @@
     "lesson": "07",
     "actor": "review",
     "event": "revise"
+  },
+  {
+    "at": "2027-01-02T05:03:19.181Z",
+    "lesson": "01",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "at": "2027-01-02T05:07:23.974Z",
+    "lesson": "01",
+    "actor": "dot",
+    "event": "proof"
   }
 ]
