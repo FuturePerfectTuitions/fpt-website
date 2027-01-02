@@ -1552,5 +1552,23 @@
     "lesson": "19",
     "actor": "author",
     "event": "brief"
+  },
+  {
+    "at": "2027-01-02T04:34:04Z",
+    "lesson": "07",
+    "actor": "dot",
+    "event": "recorded"
+  },
+  {
+    "at": "2027-01-02T04:43:00Z",
+    "lesson": "07",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "at": "2027-01-02T04:48:21.794Z",
+    "lesson": "07",
+    "actor": "dot",
+    "event": "proof"
   }
 ]
