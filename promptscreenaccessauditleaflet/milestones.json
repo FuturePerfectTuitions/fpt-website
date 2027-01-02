@@ -1894,5 +1894,17 @@
     "lesson": "16",
     "actor": "review",
     "event": "revise"
+  },
+  {
+    "at": "2027-01-02T07:55:00Z",
+    "lesson": "19",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-02T07:55:00Z",
+    "lesson": "19",
+    "actor": "review",
+    "event": "waiting"
   }
 ]
