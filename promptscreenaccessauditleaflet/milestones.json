@@ -1624,5 +1624,11 @@
     "lesson": "01",
     "actor": "review",
     "event": "reviewed"
+  },
+  {
+    "at": "2027-01-02T05:20:00Z",
+    "lesson": "21",
+    "actor": "author",
+    "event": "brief"
   }
 ]
