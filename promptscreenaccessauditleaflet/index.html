@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Year 5 English · Progress log | Future Perfect Tuitions</title>
+<title>Year 4 &amp; Year 5 English and VR · Progress log | Future Perfect Tuitions</title>
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#102b54">
@@ -33,7 +33,7 @@ h1{font-size:clamp(1.7rem,4vw,2.45rem);letter-spacing:-.04em;font-weight:680;lin
 .score{display:flex;align-items:center;justify-content:end;gap:10px;line-height:1.12}
 .score strong{font-size:2rem;font-weight:660;white-space:nowrap;letter-spacing:-.03em}
 .score small{display:block;color:#dce8fa;font-size:.86rem;max-width:6em;line-height:1.25}
-.track{margin-top:20px;display:flex;gap:4px}
+.year-tracks{display:grid;gap:11px;margin-top:20px}.year-row{display:grid;grid-template-columns:105px minmax(0,1fr);gap:10px;align-items:center}.year-label{font-size:.82rem;font-weight:650;color:#e2edfc;white-space:nowrap}.track{margin-top:0;display:flex;gap:4px}
 .track span{flex:1;height:9px;background:#496384;border-radius:2px}
 .track .sent{background:#71e0c4}
 .hero p{margin-top:12px;font-size:.88rem;color:#e2edfc}
@@ -76,7 +76,7 @@ header .wrap{min-height:68px}.refresh{gap:4px}.refresh span{display:none}
 main{padding:18px 0}.hero{padding:19px}.hero .row{align-items:flex-end;gap:7px}
 h1{font-size:1.58rem}.eyebrow{font-size:.69rem}.score{gap:4px;flex-direction:column;align-items:end}
 .score small{white-space:nowrap;font-size:.7rem;max-width:none}.score strong{font-size:1.26rem}
-.track{gap:2px;margin-top:15px}.track span{height:7px}
+.year-row{grid-template-columns:75px minmax(0,1fr);gap:6px}.year-label{font-size:.72rem}.track{gap:2px;margin-top:0}.track span{height:7px}
 .hero p{font-size:.8rem}.toolbar{margin-top:22px;gap:10px}
 .filters{width:100%;display:grid;grid-template-columns:1.12fr 1fr}
 .filters select{width:100%;max-width:100%;padding:7px;font-size:.83rem;min-width:0}
@@ -97,25 +97,30 @@ li b{font-size:.95rem}li p{font-size:.86rem}.date{margin-top:18px}
 <div class="refresh"><span id="check"></span><button type="button" id="refresh"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 10a8.5 8.5 0 1 0-.9 6M21 4v6h-6"/></svg>Refresh</button></div>
 </div></header>
 <main class="wrap">
-<section class="hero"><div class="row"><div><div class="eyebrow">Year 5 English</div><h1>Lesson progress</h1></div><div class="score"><strong id="count">—</strong><small>lessons published</small></div></div>
-<div class="track" id="track" aria-hidden="true"></div><p id="recent">Loading verified milestones…</p></section>
+<section class="hero"><div class="row"><div><div class="eyebrow">Year 4 &amp; Year 5 English and VR</div><h1>Lesson progress</h1></div><div class="score"><strong id="count">—</strong><small>lessons with publication recorded</small></div></div>
+<div class="year-tracks" id="track"></div><p id="recent">Loading verified milestones…</p></section>
 <div id="notice" role="status"></div>
-<section aria-label="Milestones"><div class="row toolbar"><h2>Activity log</h2><div class="filters"><select id="lesson" aria-label="Filter by lesson"><option value="">All lessons</option></select><select id="who" aria-label="Filter by contributor"><option value="">All contributors</option></select><button id="reset" type="button">Clear filters</button></div></div>
+<section aria-label="Milestones"><div class="row toolbar"><h2>Activity log</h2><div class="filters"><select id="year" aria-label="Filter by year"><option value="">Both years</option><option value="4">Year 4</option><option value="5">Year 5</option></select><select id="lesson" aria-label="Filter by lesson"><option value="">All lessons</option></select><select id="who" aria-label="Filter by contributor"><option value="">All contributors</option></select><button id="reset" type="button">Clear filters</button></div></div>
 <div class="meta" id="meta" aria-live="polite">Newest first · UK time · Checks for updates every minute</div>
 <div id="log"></div>
 <noscript>Please turn on JavaScript to view the activity log.</noscript>
 </section>
-<footer class="foot"><span id="foot">Publication and educational review are tracked separately.</span><a href="#top">Back to top ↑</a></footer>
+<footer class="foot"><span id="foot">Publication history and educational review are tracked separately. Older Year 5 publications are retained; they do not certify the current rebuild.</span><a href="#top">Back to top ↑</a></footer>
 </main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
 const actors={author:'ChatGPT',review:'Reviewer',dot:'Dot',team:'FPT team'};
 const titles=['Project','Settings','Figures of Speech','Non-chronological Reports','Punctuation and Comprehension','Instructional Reports','Verbal Reasoning','Comparing Texts','Advertising','Diary Writing','Persuasive Writing','Verbal Reasoning','Riddles and Puzzles','Myths and Legends','Parentheses','Relative Clauses','Conjunctions','Modal Verbs','Spellings, part 1','Spellings, part 2','Spellings, part 3','Spellings, part 4','Revision packs 1 and 2','Learning and Performing a Poem','Narrative Writing','Character Description','Beginning and Build-up','Planning the Dilemma','Writing the Dilemma','Closing and Editing','Reading Assessment','Degrees of Possibility','Reading Comprehension','Improving Sentences','Suspense and Thrillers','Character Descriptions and Recounting','Similes and Metaphors'];
+const titles4=["Project","Transitioning from Year 3 to Year 4","Autumn Starter","Apostrophes, Inverted Commas and Creative Writing","Prepositions, Adverbial Phrases","Pronouns and Possessive Nouns","Present perfect tense","Prefixes","Descriptive writing","Plurals and Pronouns","Standard English and Compound Words","Term Starter","Adverbs","Fronted Adverbials","Verb Inflections","Homophones and Near Homophones","Commas","Powerful Adjectives and Noun Phrases","Editing","Determiners","Word Families","Prepositional Phrases and Expanded Noun Phrases","Inverted Commas and Speech Punctuations 1","Inverted Commas and Speech Punctuations 2","Paragraphs","Perfect Tenses","Prefixes in depth 'super' 'sub' 'inter' 'anti' 'auto' 'ex' 'non'","Plural Possessive Apostrophes","Clauses","Nouns and Pronouns","Revision 1","Revision 2","Revision 3","Revision 4","Spellings Revision"];
+const titleSets={4:titles4,5:titles};
+const eventYear=e=>e.year===undefined?5:e.year;
+const eventKey=e=>eventYear(e)+':'+e.lesson;
 const waiting=['Waiting for an internal check. No action needed from you.','Waiting','wait'];
 const words={
 joined:['Dot took on production and delivery. ChatGPT and the reviewer handle teaching and checks.','Handover','done'],
 started:['Work on the teaching plan has begun.','In progress'],
+source_checked:['Source files, current Portal resource mapping and protected scope checked.','Source checked','done'],
 brief:['Teaching brief submitted for independent review.','Brief submitted'],
 reviewed:['The reviewer recorded the first educational assessment.','Reviewed'],
 ready:['The teaching plan passed independent review and is ready for production.','Ready to build','good'],
@@ -138,21 +143,22 @@ hold:waiting, // Historical internal checks
 waiting,
 owner_action:['Your input is needed before work can continue.','On hold','owner'],
 resumed:['The outstanding check was resolved and work resumed.','Resumed'],
-complete:['The Year 5 English project and archive checks are complete.','Complete','good']};
+complete:['The English and associated VR project and archive checks are complete.','Complete','good']};
 const zone='Europe/London';
 const fmt=options=>new Intl.DateTimeFormat('en-GB',{timeZone:zone,...options});
 const day=fmt({weekday:'long',year:'numeric',month:'long',day:'numeric'}),clock=fmt({hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}),short=fmt({day:'numeric',month:'short',year:'numeric'});
 const node=(tag,text,cls)=>{let el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el};
 const code=i=>String(i).padStart(2,'0');
-titles.forEach((v,i)=>$('lesson').add(new Option(i?code(i)+' · '+v:'Project updates',code(i))));
+function lessonOptions(){const select=$('lesson'),old=select.value,year=$('year').value;select.replaceChildren(new Option('All lessons',''));for(const y of [4,5]){if(year&&String(y)!==year)continue;titleSets[y].forEach((v,i)=>select.add(new Option(i?'Y'+y+' · '+code(i)+' · '+v:'Year '+y+' project updates',y+':'+code(i))))}if([...select.options].some(o=>o.value===old))select.value=old;}
+lessonOptions();
 Object.entries(actors).forEach(([k,v])=>$('who').add(new Option(v,k)));
 let entries=[],busy=false,prior='';
 function validate(items){
  if(!Array.isArray(items)||!items.length)throw Error();
  const seen=new Set();
  return items.filter(it=>{
- if(!it||!Object.hasOwn(words,it.event)||!Object.hasOwn(actors,it.actor)||!/^([0-2][0-9]|3[0-6])$/.test(it.lesson)||!Number.isFinite(Date.parse(it.at)))throw Error();
- const key=[Date.parse(it.at),it.lesson,it.actor,it.event].join('|');
+ if(!it||!Object.hasOwn(words,it.event)||!Object.hasOwn(actors,it.actor)||![4,5].includes(eventYear(it))||!/^([0-2][0-9]|3[0-6])$/.test(it.lesson)||Number(it.lesson)>=titleSets[eventYear(it)].length||!Number.isFinite(Date.parse(it.at)))throw Error();
+ const key=[Date.parse(it.at),eventKey(it),it.actor,it.event].join('|');
  if(seen.has(key))return false;seen.add(key);return true});
 }
 // Match open work to its first confirmed outcome in the full lesson timeline.
@@ -175,8 +181,9 @@ function completions(timeline){
  const done=new Map(),pending=new Map();
  for(let i=timeline.length-1;i>=0;i--){
   const e=timeline[i];
-  if(!pending.has(e.lesson))pending.set(e.lesson,new Set());
-  const open=pending.get(e.lesson);
+  const k=eventKey(e);
+  if(!pending.has(k))pending.set(k,new Set());
+  const open=pending.get(k);
   for(const start of open){
    let label=finishes[start.event][e.event];
    // Older internal holds predate explicit resolution events.
@@ -194,15 +201,15 @@ function completedText(start,end){
  return end.label+' '+when+'.';
 }
 function paint(){
- let lesson=$('lesson').value,who=$('who').value;
+ let lesson=$('lesson').value,who=$('who').value,year=$('year').value;
  const done=completions(entries);
- const list=entries.filter(it=>(!lesson||lesson===it.lesson)&&(!who||it.actor===who));
- const live=new Set(entries.filter(e=>['verified','published'].includes(e.event)&&e.lesson!=='00').map(e=>e.lesson));
- $('count').textContent=live.size+' / 36';
- const marks=Array.from({length:36},(_,i)=>node('span',undefined,live.has(code(i+1))?'sent':''));
- $('track').replaceChildren(...marks);
+ const list=entries.filter(it=>(!year||String(eventYear(it))===year)&&(!lesson||lesson===eventKey(it))&&(!who||it.actor===who));
+ const live=new Set(entries.filter(e=>['verified','published'].includes(e.event)&&e.lesson!=='00').map(eventKey));
+ $('count').textContent=live.size+' / 70';
+ const rows=[4,5].map(y=>{const total=titleSets[y].length-1,n=Array.from(live).filter(k=>k.startsWith(y+':')).length;const row=node('div',undefined,'year-row');const label=node('span','Y'+y+' · '+n+' / '+total,'year-label');const track=node('div',undefined,'track');track.setAttribute('aria-label','Year '+y+': '+n+' of '+total+' lessons with publication recorded');track.replaceChildren(...Array.from({length:total},(_,i)=>node('span',undefined,live.has(y+':'+code(i+1))?'sent':'')));row.append(label,track);return row});
+ $('track').replaceChildren(...rows);
  if(entries.length){const time=new Date(entries[0].at);$('recent').textContent='Latest milestone · '+short.format(time)+' at '+clock.format(time)+' UK time'}
- $('reset').style.display=lesson||who?'inline-flex':'none';
+ $('reset').style.display=lesson||who||year?'inline-flex':'none';
  $('meta').textContent=list.length+' '+(list.length===1?'entry':'entries')+' · Newest first · UK time · Checks every minute';
  let last='',ol;const frag=document.createDocumentFragment();
  for(let e of list){
@@ -211,7 +218,7 @@ function paint(){
  const li=node('li'),tm=node('time',clock.format(dt));tm.dateTime=e.at;
  const end=done.get(e);
  const copy=node('div',undefined,'copy'),[msg,tag,colour]=end?[completedText(e,end),'Completed','good']:words[e.event];
- const label=e.lesson==='00'?'Project update':'Lesson '+e.lesson+' · '+titles[+e.lesson];
+ const y=eventYear(e),label=e.lesson==='00'?'Year '+y+' · Project update':'Year '+y+' · Lesson '+e.lesson+' · '+titleSets[y][+e.lesson];
  copy.append(node('b',label),node('p',e.event==='published'&&e.actor!=='team'?'The revised lesson is published for eligible pupils.':msg));
  li.append(tm,copy,node('span',actors[e.actor],'person '+e.actor),node('span',tag,'tag '+(colour||'')));
  ol.append(li)
@@ -242,7 +249,8 @@ async function refresh(){
  }finally{busy=false;$('refresh').disabled=false}
 }
 $('lesson').onchange=$('who').onchange=paint;
-$('reset').onclick=()=>{$('lesson').value='';$('who').value='';paint()};
+$('year').onchange=()=>{lessonOptions();paint()};
+$('reset').onclick=()=>{$('year').value='';lessonOptions();$('lesson').value='';$('who').value='';paint()};
 $('refresh').onclick=refresh;
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 setInterval(()=>{if(!document.hidden)refresh()},60000);

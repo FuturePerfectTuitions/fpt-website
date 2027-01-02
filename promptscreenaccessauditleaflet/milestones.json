@@ -1978,5 +1978,26 @@
     "lesson": "23",
     "actor": "review",
     "event": "reviewed"
+  },
+  {
+    "at": "2027-01-02T10:51:28.147Z",
+    "lesson": "11",
+    "actor": "dot",
+    "event": "source_checked",
+    "year": 4
+  },
+  {
+    "at": "2027-01-02T11:13:54Z",
+    "lesson": "11",
+    "actor": "author",
+    "event": "started",
+    "year": 4
+  },
+  {
+    "at": "2027-01-02T11:36:09Z",
+    "lesson": "11",
+    "actor": "author",
+    "event": "brief",
+    "year": 4
   }
 ]
