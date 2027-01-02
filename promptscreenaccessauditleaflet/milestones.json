@@ -1696,5 +1696,59 @@
     "lesson": "03",
     "actor": "dot",
     "event": "proof"
+  },
+  {
+    "at": "2027-01-02T05:51:54.901437Z",
+    "lesson": "04",
+    "actor": "dot",
+    "event": "recorded"
+  },
+  {
+    "at": "2027-01-02T05:55:31.675149Z",
+    "lesson": "04",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "at": "2027-01-02T06:09:53.005326Z",
+    "lesson": "04",
+    "actor": "dot",
+    "event": "proof"
+  },
+  {
+    "at": "2027-01-02T05:59:21.220327Z",
+    "lesson": "05",
+    "actor": "dot",
+    "event": "recorded"
+  },
+  {
+    "at": "2027-01-02T06:08:49.088483Z",
+    "lesson": "05",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "at": "2027-01-02T06:21:50.865491Z",
+    "lesson": "05",
+    "actor": "dot",
+    "event": "proof"
+  },
+  {
+    "at": "2027-01-02T05:59:22.450572Z",
+    "lesson": "06",
+    "actor": "dot",
+    "event": "recorded"
+  },
+  {
+    "at": "2027-01-02T06:08:38.580529Z",
+    "lesson": "06",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "at": "2027-01-02T06:21:51.260999Z",
+    "lesson": "06",
+    "actor": "dot",
+    "event": "proof"
   }
 ]
