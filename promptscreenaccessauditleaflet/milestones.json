@@ -1504,5 +1504,17 @@
     "lesson": "10",
     "actor": "author",
     "event": "brief"
+  },
+  {
+    "at": "2027-01-02T03:33:00Z",
+    "lesson": "10",
+    "actor": "review",
+    "event": "reviewed"
+  },
+  {
+    "at": "2027-01-02T03:33:00Z",
+    "lesson": "10",
+    "actor": "review",
+    "event": "ready"
   }
 ]
