@@ -1822,5 +1822,47 @@
     "lesson": "01",
     "actor": "review",
     "event": "reviewed"
+  },
+  {
+    "lesson": "02",
+    "at": "2027-01-02T07:08:12.625609Z",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "lesson": "03",
+    "at": "2027-01-02T07:08:06.025623Z",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "lesson": "04",
+    "at": "2027-01-02T07:09:44.149434Z",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "lesson": "05",
+    "at": "2027-01-02T07:23:51.462219Z",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "lesson": "06",
+    "at": "2027-01-02T07:23:57.538205Z",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "lesson": "07",
+    "at": "2027-01-02T07:23:49.834223Z",
+    "actor": "dot",
+    "event": "film"
+  },
+  {
+    "lesson": "08",
+    "at": "2027-01-02T07:16:15.503655Z",
+    "actor": "dot",
+    "event": "film"
   }
 ]
