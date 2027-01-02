@@ -1750,5 +1750,11 @@
     "lesson": "06",
     "actor": "dot",
     "event": "proof"
+  },
+  {
+    "at": "2027-01-02T06:21:33Z",
+    "lesson": "22",
+    "actor": "author",
+    "event": "brief"
   }
 ]
