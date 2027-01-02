@@ -1942,5 +1942,11 @@
     "lesson": "10",
     "actor": "author",
     "event": "brief"
+  },
+  {
+    "at": "2027-01-02T09:16:53Z",
+    "lesson": "11",
+    "actor": "author",
+    "event": "brief"
   }
 ]
